@@ -1,3 +1,6 @@
+> **KaraDesk** is a modified version of [RustDesk](https://github.com/rustdesk/rustdesk) 1.5.5, changed since 2026-12-26 (name, icons, updater, Windows build).
+> It is not affiliated with or endorsed by RustDesk. Like the original, it is licensed under the [AGPL-3.0](LICENCE); the original copyright notices are kept.
+
 <p align="center">
   <img src="res/logo-header.svg" alt="RustDesk - Your remote desktop"><br>
   <a href="#raw-steps-to-build">Build</a> •
